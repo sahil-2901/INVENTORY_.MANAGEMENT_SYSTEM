@@ -1,0 +1,17 @@
+              INVENTORY MANAGEMENT SYSTEM
+
+                Invoice Number :  1003
+                Customer Name  :  Mohan
+                Contact Number :  8876543290
+
+   -------------------------------------------------------
+
+           Product Name       Quantity           Price
+
+             Fogg                    1                   500
+             Wildstone             1                   300
+
+   ---------------------------------------------------------
+                       Total Amount:           800
+
+                        Thank You Visit Again

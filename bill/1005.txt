@@ -1,0 +1,17 @@
+             INVENTORY MANAGEMENT SYSTEM
+
+                Invoice Number :  1001
+                Customer Name  :  Astha
+                Contact Number :  9176547286
+
+   -------------------------------------------------------
+
+           Product Name       Quantity              Price
+
+             Ncrt Book                1                    799
+             Novel                    1                    499
+
+   ---------------------------------------------------------
+                       Total Amount:          1298
+
+                        Thank You Visit Again

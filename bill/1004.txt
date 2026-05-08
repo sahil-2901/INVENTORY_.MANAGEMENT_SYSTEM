@@ -1,0 +1,17 @@
+              INVENTORY MANAGEMENT SYSTEM
+
+                Invoice Number :  1004
+                Customer Name  :  Sahil
+                Contact Number :  9155971263
+
+   -------------------------------------------------------
+
+           Product Name       Quantity            Price
+
+             Iphone                 1                  49,000
+
+
+   ---------------------------------------------------------
+                       Total Amount:          49,000
+
+                        Thank You Visit Again

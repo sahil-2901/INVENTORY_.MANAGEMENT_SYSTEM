@@ -1,0 +1,17 @@
+            INVENTORY MANAGEMENT SYSTEM
+
+                Invoice Number :  1001
+                Customer Name  :  Ritik
+                Contact Number :  9870943210
+
+   -------------------------------------------------------
+
+           Product Name       Quantity               Price
+
+             Apple               2 Dozen                   800
+             Mango              1 Dozen                    300
+
+   ---------------------------------------------------------
+                       Total Amount:   1100
+
+                        Thank You Visit Again

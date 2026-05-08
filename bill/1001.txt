@@ -1,0 +1,18 @@
+
+               INVENTORY MANAGEMENT SYSTEM
+
+                Invoice Number :  1001
+                Customer Name  :  Rahul
+                Contact Number :  9876543210
+
+   -------------------------------------------------------
+
+           Product Name       Quantity           Price
+
+             Mouse                  2                    1000
+             Keyboard             1                      800
+
+   ---------------------------------------------------------
+                       Total Amount:          1800
+
+                        Thank You Visit Again
